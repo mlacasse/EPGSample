@@ -7,7 +7,7 @@
 		"test": "jest"
 	},
 	"dependencies": {
-		"@babel/core": "7.0.0",
+		"@babel/core": "7.29.6",
 		"@youi/react-native-youi": "5.11.0",
 		"babel-preset-react-native": "4.0.0",
 		"lodash.debounce": "^4.0.8",
